@@ -1,0 +1,64 @@
+{
+    "siswa": [
+        {
+            "nis": "202601",
+            "nama": "Alya",
+            "jurusan": "IPA",
+            "status": "Reguler",
+            "keterangan": "Kelas XI MIPA 2 -"
+        },
+        {
+            "nis": "202602",
+            "nama": "Bagas",
+            "jurusan": "IPS",
+            "status": "Pindahan",
+            "keterangan": "SMA Negeri 1"
+        },
+        {
+            "nis": "26001",
+            "nama": "Dinda rahma",
+            "jurusan": "IPA",
+            "status": "Reguler",
+            "keterangan": "MIPA 2"
+        },
+        {
+            "nis": "260004",
+            "nama": "devira",
+            "jurusan": "IPS",
+            "status": "Pindahan",
+            "keterangan": "sman 7 bandung"
+        }
+    ],
+    "nilai": [
+        {
+            "nis": "202601",
+            "mapel": "MATEMATIKA",
+            "nilai": 88
+        },
+        {
+            "nis": "202601",
+            "mapel": "B.INDO",
+            "nilai": 85
+        },
+        {
+            "nis": "202602",
+            "mapel": "MATEMATIKA",
+            "nilai": 90
+        },
+        {
+            "nis": "26001",
+            "mapel": "B.INGGRIS",
+            "nilai": 85
+        },
+        {
+            "nis": "202601",
+            "mapel": "fisika",
+            "nilai": 80
+        },
+        {
+            "nis": "260004",
+            "mapel": "matematika",
+            "nilai": 80
+        }
+    ]
+}

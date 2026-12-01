@@ -1,0 +1,40 @@
+{
+    "siswa": [
+        {
+            "tipe": "reguler",
+            "nis": "202601",
+            "nama": "Alya",
+            "kode_jurusan": "IPA",
+            "extra": "Kelas XI MIPA 2"
+        },
+        {
+            "tipe": "pindahan",
+            "nis": "202602",
+            "nama": "Bagas",
+            "kode_jurusan": "IPS",
+            "extra": "SMK Negeri 1"
+        }
+    ],
+    "nilai": [
+        {
+            "nis": "202601",
+            "mapel": "MATEMATIKA",
+            "nilai": 88
+        },
+        {
+            "nis": "202601",
+            "mapel": "B.INDO",
+            "nilai": 85
+        },
+        {
+            "nis": "202602",
+            "mapel": "MATEMATIKA",
+            "nilai": 90
+        },
+        {
+            "nis": "202602",
+            "mapel": "B.INDO",
+            "nilai": 90
+        }
+    ]
+}
